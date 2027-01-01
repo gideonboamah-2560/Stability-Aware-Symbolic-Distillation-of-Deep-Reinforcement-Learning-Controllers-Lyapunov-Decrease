@@ -1,0 +1,99 @@
+{
+ "LQR": {
+  "frac": 0.9959071726854026,
+  "status": "inconclusive (min box size)",
+  "cex": 35,
+  "c_cert": 0.15254864579340746,
+  "falsify": 0
+ },
+ "0/Symbolic-plain": {
+  "frac": 0.0,
+  "status": "inconclusive (box budget)",
+  "cex": 580,
+  "lmi": 0.1246228180684005,
+  "lmi_ok": false,
+  "boxes": 5119476,
+  "falsify": 0
+ },
+ "0/Symbolic-stable": {
+  "frac": 0.5056876418378389,
+  "status": "inconclusive (min box size)",
+  "cex": 32,
+  "lmi": -0.002269840355469545,
+  "lmi_ok": true,
+  "boxes": 198420,
+  "falsify": 0
+ },
+ "1/Symbolic-plain": {
+  "frac": 0.0,
+  "status": "inconclusive (box budget)",
+  "cex": 552,
+  "lmi": 0.15981413374019018,
+  "lmi_ok": false,
+  "boxes": 4862868,
+  "falsify": 0
+ },
+ "1/Symbolic-stable": {
+  "frac": 0.00610147885974651,
+  "status": "inconclusive (min box size)",
+  "cex": 86,
+  "lmi": -2.5128324435345906e-05,
+  "lmi_ok": true,
+  "boxes": 72698,
+  "falsify": 0
+ },
+ "2/Symbolic-plain": {
+  "frac": 0.0,
+  "status": "inconclusive (box budget)",
+  "cex": 594,
+  "lmi": 0.15073799722898018,
+  "lmi_ok": false,
+  "boxes": 5247276,
+  "falsify": 0
+ },
+ "2/Symbolic-stable": {
+  "frac": 0.2290989763491948,
+  "status": "inconclusive (min box size)",
+  "cex": 58,
+  "lmi": -0.0011873348490606395,
+  "lmi_ok": true,
+  "boxes": 120786,
+  "falsify": 0
+ },
+ "3/Symbolic-plain": {
+  "frac": 0.0,
+  "status": "inconclusive (box budget)",
+  "cex": 606,
+  "lmi": 0.2000074554746425,
+  "lmi_ok": false,
+  "boxes": 5207780,
+  "falsify": 0
+ },
+ "3/Symbolic-stable": {
+  "frac": 0.0,
+  "status": "inconclusive (box budget)",
+  "cex": 190,
+  "lmi": 0.014065091084720135,
+  "lmi_ok": false,
+  "boxes": 5965944,
+  "falsify": 0
+ },
+ "4/Symbolic-plain": {
+  "frac": 0.0,
+  "status": "inconclusive (box budget)",
+  "cex": 678,
+  "lmi": 0.19281938806867402,
+  "lmi_ok": false,
+  "boxes": 5936588,
+  "falsify": 0
+ },
+ "4/Symbolic-stable": {
+  "frac": 0.0,
+  "status": "inconclusive (min box size)",
+  "cex": 84,
+  "lmi": 6.985510361901676e-05,
+  "lmi_ok": false,
+  "boxes": 5519796,
+  "falsify": 0
+ }
+}

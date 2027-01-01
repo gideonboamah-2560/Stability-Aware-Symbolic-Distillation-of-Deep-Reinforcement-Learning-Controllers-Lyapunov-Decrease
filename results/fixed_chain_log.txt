@@ -1,0 +1,98 @@
+saved results/cert_baselines.json
+== seed 0, lam_r 1.0
+seed 0: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.02092 | cex 284 | terms 7 | val ret -179.2 succ 1.00
+  round 1: certified 18.84% of D | LMI max-eig -0.00084 | cex 64 | terms 7 | val ret -172.9 succ 1.00
+  round 2: certified 40.44% of D | LMI max-eig -0.00180 | cex 47 | terms 7 | val ret -175.4 succ 1.00
+  round 3: certified 51.82% of D | LMI max-eig -0.00231 | cex 36 | terms 7 | val ret -175.4 succ 1.00
+  round 4: certified 58.51% of D | LMI max-eig -0.00261 | cex 26 | terms 7 | val ret -174.1 succ 1.00
+done in 81s
+== seed 1, lam_r 1.0
+seed 1: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.07666 | cex 444 | terms 7 | val ret -175.8 succ 1.00
+  round 1: certified 0.00% of D | LMI max-eig +0.00467 | cex 142 | terms 8 | val ret -167.4 succ 1.00
+  round 2: certified 0.00% of D | LMI max-eig +0.00107 | cex 100 | terms 8 | val ret -167.4 succ 1.00
+  round 3: certified 0.00% of D | LMI max-eig +0.00002 | cex 86 | terms 8 | val ret -167.4 succ 1.00
+  round 4: certified 9.88% of D | LMI max-eig -0.00041 | cex 66 | terms 8 | val ret -167.4 succ 1.00
+done in 256s
+== seed 2, lam_r 1.0
+seed 2: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.11528 | cex 568 | terms 6 | val ret -179.9 succ 1.00
+  round 1: certified 0.00% of D | LMI max-eig +0.00431 | cex 150 | terms 7 | val ret -187.1 succ 1.00
+  round 2: certified 0.00% of D | LMI max-eig +0.00050 | cex 102 | terms 7 | val ret -188.4 succ 1.00
+  round 3: certified 9.96% of D | LMI max-eig -0.00052 | cex 84 | terms 7 | val ret -188.4 succ 1.00
+  round 4: certified 20.37% of D | LMI max-eig -0.00107 | cex 84 | terms 7 | val ret -188.4 succ 1.00
+done in 205s
+== seed 3, lam_r 1.0
+seed 3: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.13600 | cex 504 | terms 7 | val ret -164.1 succ 1.00
+  round 1: certified 0.00% of D | LMI max-eig +0.03897 | cex 292 | terms 7 | val ret -160.0 succ 1.00
+  round 2: certified 0.00% of D | LMI max-eig +0.02546 | cex 244 | terms 7 | val ret -159.9 succ 1.00
+  round 3: certified 0.00% of D | LMI max-eig +0.01973 | cex 222 | terms 7 | val ret -159.9 succ 1.00
+  round 4: certified 0.00% of D | LMI max-eig +0.01640 | cex 208 | terms 7 | val ret -159.9 succ 1.00
+done in 305s
+== seed 4, lam_r 1.0
+seed 4: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.03667 | cex 316 | terms 7 | val ret -175.3 succ 1.00
+  round 1: certified 0.00% of D | LMI max-eig +0.00136 | cex 104 | terms 7 | val ret -174.0 succ 1.00
+  round 2: certified 8.97% of D | LMI max-eig -0.00038 | cex 72 | terms 7 | val ret -174.0 succ 1.00
+  round 3: certified 22.87% of D | LMI max-eig -0.00098 | cex 51 | terms 7 | val ret -172.7 succ 1.00
+  round 4: certified 32.09% of D | LMI max-eig -0.00137 | cex 54 | terms 7 | val ret -172.7 succ 1.00
+done in 129s
+== seed 0, lam_r 3.0
+seed 0: DAgger reproduces stored stable student: True
+  round 0: certified 10.92% of D | LMI max-eig -0.00049 | cex 72 | terms 7 | val ret -172.8 succ 1.00
+  round 1: certified 77.73% of D | LMI max-eig -0.00350 | cex 10 | terms 7 | val ret -175.3 succ 1.00
+  round 2: certified 86.54% of D | LMI max-eig -0.00389 | cex 6 | terms 7 | val ret -175.2 succ 1.00
+  round 3: certified 89.04% of D | LMI max-eig -0.00400 | cex 6 | terms 7 | val ret -175.2 succ 1.00
+  round 4: certified 91.27% of D | LMI max-eig -0.00410 | cex 6 | terms 7 | val ret -175.3 succ 1.00
+done in 29s
+== seed 1, lam_r 3.0
+seed 1: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.00455 | cex 138 | terms 8 | val ret -167.5 succ 1.00
+  round 1: certified 53.00% of D | LMI max-eig -0.00219 | cex 26 | terms 8 | val ret -169.9 succ 1.00
+  round 2: certified 67.43% of D | LMI max-eig -0.00278 | cex 22 | terms 8 | val ret -169.9 succ 1.00
+  round 3: certified 73.82% of D | LMI max-eig -0.00304 | cex 12 | terms 8 | val ret -170.0 succ 1.00
+  round 4: certified 76.93% of D | LMI max-eig -0.00317 | cex 10 | terms 8 | val ret -170.0 succ 1.00
+done in 90s
+== seed 2, lam_r 3.0
+seed 2: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.00315 | cex 140 | terms 7 | val ret -188.3 succ 1.00
+  round 1: certified 62.48% of D | LMI max-eig -0.00327 | cex 28 | terms 7 | val ret -188.1 succ 1.00
+  round 2: certified 72.85% of D | LMI max-eig -0.00381 | cex 19 | terms 7 | val ret -188.1 succ 1.00
+  round 3: certified 78.07% of D | LMI max-eig -0.00408 | cex 14 | terms 7 | val ret -188.2 succ 1.00
+  round 4: certified 81.60% of D | LMI max-eig -0.00427 | cex 33 | terms 7 | val ret -188.2 succ 1.00
+done in 78s
+== seed 3, lam_r 3.0
+seed 3: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.03542 | cex 280 | terms 7 | val ret -159.9 succ 1.00
+  round 1: certified 0.00% of D | LMI max-eig +0.00125 | cex 190 | terms 7 | val ret -160.8 succ 1.00
+  round 2: certified 0.00% of D | LMI max-eig +0.00000 | cex 141 | terms 7 | val ret -160.8 succ 1.00
+  round 3: certified 10.62% of D | LMI max-eig -0.00045 | cex 70 | terms 7 | val ret -160.8 succ 1.00
+  round 4: certified 20.70% of D | LMI max-eig -0.00088 | cex 58 | terms 7 | val ret -160.8 succ 1.00
+done in 134s
+== seed 4, lam_r 3.0
+seed 4: DAgger reproduces stored stable student: True
+  round 0: certified 0.00% of D | LMI max-eig +0.00315 | cex 126 | terms 7 | val ret -175.1 succ 1.00
+  round 1: certified 58.13% of D | LMI max-eig -0.00248 | cex 22 | terms 7 | val ret -175.0 succ 1.00
+  round 2: certified 70.99% of D | LMI max-eig -0.00303 | cex 17 | terms 7 | val ret -175.0 succ 1.00
+  round 3: certified 77.16% of D | LMI max-eig -0.00329 | cex 12 | terms 7 | val ret -175.0 succ 1.00
+  round 4: certified 80.28% of D | LMI max-eig -0.00342 | cex 8 | terms 7 | val ret -175.0 succ 1.00
+done in 76s
+== seed 0, lam_r 10.0
+seed 0: DAgger reproduces stored stable student: True
+  round 0: certified 64.10% of D | LMI max-eig -0.00291 | cex 20 | terms 9 | val ret -173.8 succ 1.00
+  round 1: certified 91.24% of D | LMI max-eig -0.00413 | cex 6 | terms 9 | val ret -175.1 succ 1.00
+  round 2: certified 95.01% of D | LMI max-eig -0.00430 | cex 11 | terms 9 | val ret -175.1 succ 1.00
+done in 19s
+== seed 1, lam_r 10.0
+seed 1: DAgger reproduces stored stable student: True
+  round 0: certified 18.73% of D | LMI max-eig -0.00077 | cex 56 | terms 9 | val ret -171.2 succ 1.00
+  round 1: certified 80.12% of D | LMI max-eig -0.00326 | cex 12 | terms 10 | val ret -171.3 succ 1.00
+  round 2: certified 85.20% of D | LMI max-eig -0.00347 | cex 9 | terms 10 | val ret -171.3 succ 1.00
+  round 3: certified 89.76% of D | LMI max-eig -0.00365 | cex 6 | terms 10 | val ret -171.3 succ 1.00
+  round 4: certified 91.37% of D | LMI max-eig -0.00372 | cex 12 | terms 10 | val ret -171.3 succ 1.00
+done in 30s
+== seed 2, lam_r 10.0
+seed 2: DAgger reproduces stored stable student: True
+  round 0: certified 37.07% of D | LMI max-eig -0.00191 | cex 44 | terms 8 | val ret -188.8 succ 1.00

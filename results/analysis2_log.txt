@@ -1,0 +1,173 @@
+{
+"Teacher (SAC)": {
+"ret": [
+-136.0716,
+2.1761
+],
+"succ": [
+0.6,
+0.4899
+],
+"viol": [
+0.0978,
+0.0706
+],
+"du": [
+0.0871,
+0.0269
+],
+"roa": [
+0.6,
+0.4899
+],
+"allsucc": [
+0.4881,
+0.404
+],
+"nnz": null,
+"cert": null
+},
+"Tree (128 leaves)": {
+"ret": [
+-144.111,
+3.3143
+],
+"succ": [
+0.598,
+0.4883
+],
+"viol": [
+0.2051,
+0.0842
+],
+"du": [
+0.2872,
+0.1032
+],
+"roa": [
+0.5999,
+0.4899
+],
+"allsucc": [
+0.4215,
+0.381
+],
+"nnz": null,
+"cert": null
+},
+"Symbolic-plain": {
+"ret": [
+-151.7895,
+5.3724
+],
+"succ": [
+1.0,
+0.0
+],
+"viol": [
+0.3333,
+0.0233
+],
+"du": [
+0.0431,
+0.0053
+],
+"roa": [
+0.9995,
+0.0
+],
+"allsucc": [
+0.6803,
+0.0217
+],
+"nnz": [
+7.0,
+0.8944
+],
+"cert": [
+0.0,
+0.0
+]
+},
+"Symbolic-stable": {
+"ret": [
+-156.965,
+9.2714
+],
+"succ": [
+1.0,
+0.0
+],
+"viol": [
+0.0458,
+0.0295
+],
+"du": [
+0.0446,
+0.0075
+],
+"roa": [
+0.9995,
+0.0
+],
+"allsucc": [
+0.8327,
+0.0289
+],
+"nnz": [
+7.2,
+0.4
+],
+"cert": [
+0.1482,
+0.1992
+]
+},
+"Symbolic-certified": {
+"ret": [
+-188.2083,
+23.1215
+],
+"succ": [
+0.996,
+0.008
+],
+"viol": [
+0.0003,
+0.0
+],
+"du": [
+0.047,
+0.0029
+],
+"roa": [
+0.9995,
+0.0
+],
+"allsucc": [
+0.8407,
+0.0333
+],
+"nnz": [
+9.6,
+0.4899
+],
+"cert": [
+0.9688,
+0.0044
+]
+}
+}
+gains {'Symbolic-plain': [[-6.198349440097809, -1.2574389725923538], [0.4075182000188117, 0.12840719720638089]], 'Symbolic-stable': [[-8.524887672066688, -1.95984947681427], [0.43185733703472085, 0.075489643895611]], 'Symbolic-certified': [[-8.898074741775819, -1.932749350363857], [0.2975972234084317, 0.0899337559415588]]}
+lmi {'Symbolic-plain': [0.12462, 0.15981, 0.15074, 0.20001, 0.19282], 'Symbolic-stable': [-0.00227, -3e-05, -0.00119, 0.01407, 7e-05], 'Symbolic-certified': [-0.00493, -0.00355, -0.00635, -0.00432, -0.00382]}
+rounds [2, 3, 3, 5, 3]
+Symbolic-certified vs Symbolic-stable [ret] {'mean_diff': -19.3966, 'wins': 7, 'losses': 103, 'p': 0.0}
+Symbolic-certified vs Symbolic-stable [succ] {'mean_diff': 0.008, 'wins': 8, 'losses': 25, 'p': 0.0421}
+Symbolic-certified vs Symbolic-plain [ret] {'mean_diff': 30.6009, 'wins': 33, 'losses': 77, 'p': 0.6258}
+Symbolic-certified vs Symbolic-plain [succ] {'mean_diff': 0.1605, 'wins': 40, 'losses': 10, 'p': 0.0}
+Symbolic-certified vs Teacher (SAC) [ret] {'mean_diff': -71.71, 'wins': 7, 'losses': 103, 'p': 0.0}
+Symbolic-certified vs Teacher (SAC) [succ] {'mean_diff': 0.3526, 'wins': 55, 'losses': 19, 'p': 0.0}
+Symbolic-certified vs Tree (128 leaves) [ret] {'mean_diff': -34.5243, 'wins': 16, 'losses': 94, 'p': 0.0}
+Symbolic-certified vs Tree (128 leaves) [succ] {'mean_diff': 0.4192, 'wins': 66, 'losses': 17, 'p': 0.0}
+Symbolic-stable vs Symbolic-plain [ret] {'mean_diff': 49.9974, 'wins': 60, 'losses': 50, 'p': 0.0064}
+Symbolic-stable vs Symbolic-plain [succ] {'mean_diff': 0.1525, 'wins': 40, 'losses': 1, 'p': 0.0}

@@ -1,0 +1,5 @@
+seed 5 done in 305s
+seed 6 done in 292s
+seed 7 done in 272s
+seed 8 done in 272s
+seed 9 done in 296s

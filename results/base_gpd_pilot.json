@@ -1,0 +1,1 @@
+{"0.0001": {"val_ret": -592.8524005234126, "val_succ": 0.03, "length": 123, "best_iter": 8}, "0.001": {"val_ret": -425.01931411459657, "val_succ": 0.68, "length": 93, "best_iter": 5}, "selected": 0.001}

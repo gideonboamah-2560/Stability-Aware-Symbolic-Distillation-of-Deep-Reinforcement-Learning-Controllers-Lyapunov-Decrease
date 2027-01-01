@@ -1,0 +1,15 @@
+0.0001 {'val_ret': -592.8524005234126, 'val_succ': 0.03, 'length': 123, 'best_iter': 8}
+0.001 {'val_ret': -425.01931411459657, 'val_succ': 0.68, 'length': 93, 'best_iter': 5}
+selected parsimony 0.001
+[217s]
+gpd s0: len=93 iter=5 val_succ=0.68 cert=0.00% (inconclusive (box budget)) upper=1.00e-06 robust=31.2% ret=-382.7
+[158s]
+gpd s1: len=111 iter=4 val_succ=0.00 cert=0.00% (inconclusive (box budget)) upper=1.00e-06 robust=0.0% ret=-814.0
+[178s]
+gpd s2: len=45 iter=5 val_succ=0.00 cert=0.00% (inconclusive (box budget)) upper=1.00e-06 robust=0.0% ret=-714.3
+[142s]
+gpd s3: len=93 iter=7 val_succ=0.00 cert=0.00% (inconclusive (box budget)) upper=1.00e-06 robust=0.0% ret=-692.8
+[162s]
+gpd s4: len=67 iter=8 val_succ=0.00 cert=0.00% (inconclusive (box budget)) upper=1.00e-06 robust=0.0% ret=-713.5
+[149s]
+GPD_DONE

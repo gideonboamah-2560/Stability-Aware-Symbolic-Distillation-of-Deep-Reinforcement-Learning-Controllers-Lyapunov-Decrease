@@ -1,0 +1,32 @@
+== seed 0, lam_r 100.0
+seed 0: DAgger reproduces stored stable student: True
+  round 0: certified 82.97% of D | LMI max-eig -0.00422 | cex 10 | terms 10 | val ret -190.4 succ 1.00
+  round 1: certified 97.28% of D | LMI max-eig -0.00493 | cex 4 | terms 10 | val ret -191.7 succ 1.00
+done in 14s
+== seed 1, lam_r 100.0
+seed 1: DAgger reproduces stored stable student: True
+  round 0: certified 87.37% of D | LMI max-eig -0.00476 | cex 9 | terms 9 | val ret -260.7 succ 0.96
+  round 1: certified 92.77% of D | LMI max-eig -0.00342 | cex 3 | terms 10 | val ret -194.1 succ 1.00
+  round 2: certified 96.45% of D | LMI max-eig -0.00355 | cex 20 | terms 10 | val ret -194.1 succ 1.00
+done in 20s
+== seed 2, lam_r 100.0
+seed 2: DAgger reproduces stored stable student: True
+  round 0: certified 89.40% of D | LMI max-eig -0.00583 | cex 8 | terms 9 | val ret -266.6 succ 0.98
+  round 1: certified 94.97% of D | LMI max-eig -0.00621 | cex 2 | terms 9 | val ret -264.0 succ 0.98
+  round 2: certified 97.20% of D | LMI max-eig -0.00635 | cex 4 | terms 9 | val ret -264.1 succ 0.98
+done in 21s
+== seed 3, lam_r 100.0
+seed 3: DAgger reproduces stored stable student: True
+  round 0: certified 65.69% of D | LMI max-eig -0.00291 | cex 16 | terms 10 | val ret -195.8 succ 1.00
+  round 1: certified 89.06% of D | LMI max-eig -0.00394 | cex 5 | terms 10 | val ret -195.8 succ 1.00
+  round 2: certified 92.79% of D | LMI max-eig -0.00411 | cex 6 | terms 10 | val ret -195.9 succ 1.00
+  round 3: certified 94.83% of D | LMI max-eig -0.00420 | cex 22 | terms 10 | val ret -195.9 succ 1.00
+  round 4: certified 97.24% of D | LMI max-eig -0.00432 | cex 24 | terms 10 | val ret -196.3 succ 1.00
+done in 31s
+== seed 4, lam_r 100.0
+seed 4: DAgger reproduces stored stable student: True
+  round 0: certified 68.15% of D | LMI max-eig -0.00271 | cex 16 | terms 9 | val ret -193.5 succ 1.00
+  round 1: certified 94.31% of D | LMI max-eig -0.00374 | cex 3 | terms 9 | val ret -192.3 succ 1.00
+  round 2: certified 96.25% of D | LMI max-eig -0.00382 | cex 12 | terms 9 | val ret -192.3 succ 1.00
+done in 19s
+B_DONE

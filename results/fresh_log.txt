@@ -1,0 +1,6 @@
+seed 5: plain cert 0.0% mu +0.5632 robust 4.6% | stable cert 57.7% mu -0.0025 robust 83.0% | certified cert 97.5% mu -0.0045 robust 81.6% | rounds 2 [96s]
+seed 6: plain cert 0.0% mu +0.2684 robust 44.2% | stable cert 0.0% mu +0.0075 robust 84.9% | certified cert 95.9% mu -0.0031 robust 86.0% | rounds 3 [170s]
+seed 7: plain cert 0.0% mu +0.1822 robust 68.9% | stable cert 68.8% mu -0.0032 robust 86.6% | certified cert 97.1% mu -0.0041 robust 55.3% | rounds 2 [94s]
+seed 8: plain cert 0.0% mu +0.2408 robust 60.6% | stable cert 33.4% mu -0.0016 robust 82.2% | certified cert 98.3% mu -0.0060 robust 83.8% | rounds 3 [97s]
+seed 9: plain cert 0.0% mu +0.4410 robust 6.2% | stable cert 59.3% mu -0.0025 robust 83.5% | certified cert 95.6% mu -0.0040 robust 82.7% | rounds 2 [89s]
+FRESH_DONE
