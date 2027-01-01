@@ -16,10 +16,14 @@ at a cost in return (−188.2 versus −157.0). A hand-designed energy swing-up 
 all distilled controllers on this system (99.6% certified, 89.2% robust success).
 
 ## Requirements
-Python 3.12, gymnasium 1.2.x, stable-baselines3 2.x, torch 2.x, scikit-learn 1.x, numpy, scipy,
-matplotlib. All runs use one CPU core.
+`pip install -r requirements.txt` (pinned to the versions used for teachers 5–9). Each model zip records the
+versions it was trained with in `system_info.txt`: teachers 0–4 used Python 3.12.3, stable-baselines3 2.9.0,
+torch 2.14.1 and numpy 2.4.4; teachers 5–9 used Python 3.13.18 and the versions in `requirements.txt`; gymnasium
+1.4.0 throughout. All runs use one CPU core.
 
 ## Reproduction
+`bash run_all.sh` runs every step below in order. Every stage saves its output in `results/`, so any step can
+also be re-run on its own using the files provided.
 
 ### Part 1: original pipeline (teachers, baselines, test protocol), about 1.5 h
 | Step | Command | Output |
@@ -46,9 +50,10 @@ matplotlib. All runs use one CPU core.
 |---|---|---|
 | 13 | `bash run_fixed.sh` | re-runs steps 7–11 with the corrected verifier (see note below) |
 | 14 | `for v in abs abs+cex10 abs+cex100 ratio ratio+rand full; do for s in 0 1 2 3 4; do python3 ablation.py $v $s; done; done` | ablation (`results/abl_*.json`) |
-| 15 | `python3 baselines.py energy`; `python3 baselines.py viper <s>`; `python3 baselines.py gpd_pilot`; `python3 baselines.py gpd <s>` | energy swing-up + LQR, VIPER (Q-weighted), symbolic regression in the DAgger loop |
+| 15 | `python3 baselines.py energy`; `python3 baselines.py viper <s>`; `python3 baselines.py gp_pilot`; `python3 baselines.py gp <s>`; `python3 baselines.py gpd_pilot`; `python3 baselines.py gpd <s>` | energy swing-up + LQR, VIPER (Q-weighted), symbolic regression in the DAgger loop |
 | 16 | `for s in 5 6 7 8 9; do python3 train_teacher.py $s; python3 fresh.py $s; done` | out-of-sample confirmation on fresh teachers |
 | 17 | `python3 analysis3.py && python3 build_tables3.py` | summaries (`results/report3.json`) and LaTeX tables |
+| 18 | `python3 figs_ijcas.py` | the paper's Figs. 1–3 (`figs_ijcas/`) |
 
 **Verifier fix (second revision).** An earlier version of `certify2.py` discarded a box as soon as its centre
 violated the decrease condition, although parts of the box with smaller V were still unproven; certified levels
@@ -58,11 +63,12 @@ violating centre per branch as a training counterexample, and every certificate 
 version are kept in `results/buggy_verifier/` for transparency only.
 
 ## Repository layout
-- Repository root: the current version of the code, trained models (`models/`, teacher seeds 0–9), results (`results/`)
-  and figures. The paper's figures are in `figs_ijcas/` (Fig. 1 λ_stab sweep, Fig. 2 violation maps, Fig. 3 robustness;
-  made by `figs_ijcas.py`); `figs/` and `figs2/` hold figures of earlier versions.
-- `code_certificate_guide/`: an earlier snapshot (first revision) kept for the record. It uses the verifier version
-  described in the note above and is superseded by the code at the root.
+- `*.py`, `*.sh`: all code (see Main files below).
+- `models/`: the ten SAC teachers (seeds 0–4 for development, 5–9 fresh).
+- `results/`: every log, selection record, test result and certificate behind the paper's numbers;
+  `results/buggy_verifier/` holds the results of the faulty verifier version, for transparency only.
+- `figs_ijcas/`: the paper's figures (Fig. 1 λ_stab sweep, Fig. 2 violation maps, Fig. 3 robustness);
+  `figs/` and `figs2/`: figures from the earlier pipeline stages (`analysis.py`, `analysis2.py`).
 
 ## Main files
 | File | Purpose |

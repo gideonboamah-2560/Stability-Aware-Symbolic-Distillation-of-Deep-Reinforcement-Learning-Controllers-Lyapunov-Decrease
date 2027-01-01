@@ -1,0 +1,11 @@
+# Versions used for the reported results (recorded in each models/sac_seed*.zip, system_info.txt).
+# Teachers 0-4: Python 3.12.3, stable-baselines3 2.9.0, torch 2.14.1, numpy 2.4.4.
+# Teachers 5-9: Python 3.13.18 and the versions below (gymnasium 1.4.0 for all).
+gymnasium==1.4.0
+stable-baselines3==2.9.2
+torch==2.15.0
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+gplearn==0.4.3
