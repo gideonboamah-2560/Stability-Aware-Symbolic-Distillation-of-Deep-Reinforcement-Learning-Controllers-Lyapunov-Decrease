@@ -87,3 +87,6 @@ version are kept in `results/buggy_verifier/` for transparency only.
 - Settings are chosen only on validation starts (seed 777); results come only from test starts (seed 2026).
 - Certificates refer to the nominal model and exclude a ball with V < 10⁻⁴c, handled by the linearised test.
 - SAC training is not bit-for-bit deterministic across machines; re-trained teachers may differ slightly.
+
+## License
+Released under the MIT License (see `LICENSE`).
